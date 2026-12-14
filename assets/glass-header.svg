@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="20" x2="1115" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B18"/>
+      <stop offset="0.55" stop-color="#11132A"/>
+      <stop offset="1" stop-color="#07131F"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="150" y1="40" x2="1040" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity=".16"/>
+      <stop offset=".48" stop-color="#A78BFA" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity=".10"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="110" y1="45" x2="1080" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity=".45"/>
+      <stop offset=".5" stop-color="#A78BFA" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity=".48"/>
+    </linearGradient>
+    <linearGradient id="title" x1="360" y1="108" x2="850" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".53" stop-color="#D8CCFF"/>
+      <stop offset="1" stop-color="#9BEAF5"/>
+    </linearGradient>
+    <filter id="blur1" x="-100" y="-100" width="1400" height="560" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="45"/>
+    </filter>
+    <filter id="shadow" x="70" y="12" width="1060" height="356" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity=".38"/>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#FFFFFF" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="34" fill="url(#bg)"/>
+  <g filter="url(#blur1)" opacity=".8">
+    <circle cx="260" cy="115" r="130" fill="#6D4AFF" fill-opacity=".45"/>
+    <circle cx="955" cy="250" r="145" fill="#00C9D8" fill-opacity=".30"/>
+    <circle cx="730" cy="45" r="90" fill="#9D5CFF" fill-opacity=".22"/>
+  </g>
+  <rect width="1200" height="360" rx="34" fill="url(#grid)"/>
+  <g filter="url(#shadow)">
+    <rect x="92" y="40" width="1016" height="280" rx="30" fill="url(#glass)" stroke="url(#stroke)" stroke-width="1.5"/>
+    <path d="M124 108C280 52 430 58 580 92" stroke="#FFFFFF" stroke-opacity=".16" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M1010 270C900 304 820 302 738 284" stroke="#67E8F9" stroke-opacity=".24" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <circle cx="162" cy="88" r="4" fill="#C4B5FD"/>
+  <circle cx="180" cy="88" r="4" fill="#67E8F9" fill-opacity=".8"/>
+  <circle cx="198" cy="88" r="4" fill="#FFFFFF" fill-opacity=".6"/>
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="171" font-size="64" font-weight="750" letter-spacing="7" fill="url(#title)">NIMA ABBASI</text>
+    <text x="600" y="220" font-size="21" font-weight="600" letter-spacing="3.4" fill="#E7E5F4">MERN STACK DEVELOPER <tspan fill="#8B7BDA">·</tspan> VIBE CODER</text>
+    <text x="600" y="263" font-size="15" font-weight="400" letter-spacing="1.1" fill="#B8C0D6">Turning ideas into code, creativity into experiences.</text>
+  </g>
+  <rect x="500" y="287" width="200" height="2" rx="1" fill="#A78BFA" fill-opacity=".8"/>
+</svg>
